@@ -1,0 +1,53 @@
+Restricted license - for non-production use only - expires 2026-11-23
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M3 Max
+Thread count: 16 physical cores, 16 logical processors, using up to 16 threads
+
+Optimize a model with 2 rows, 3 columns and 6 nonzeros
+Model fingerprint: 0x3b34f8ab
+Variable types: 0 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [2e+01, 4e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [4e+01, 7e+01]
+
+Solving a multi-scenario model with 3 scenarios...
+
+Found heuristic solution: objective 540.0000000
+Presolve time: 0.00s
+Presolved: 3 rows, 6 columns, 11 nonzeros
+Presolved model has 3 scenario(s)
+Variable types: 0 continuous, 6 integer (3 binary)
+Found heuristic solution: objective 640.0000000
+
+Root relaxation: objective 7.200000e+02, 4 iterations, 0.00 seconds (0.00 work units)
+Scenario 2 has been solved. 2/3 scenarios left.
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0     720.0000000  720.00000  0.00%     -    0s
+
+Optimal solution found at node 0 - now completing multiple scenarios...
+Total elapsed time = 0.00s (DegenMoves)
+
+    Nodes    |    Current Node    |    Scenario Obj. Bounds   |     Work
+             |                    |   Worst                   |
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  662.85714    0    2  420.00000  662.85714  57.8%     -    0s
+     0     2  628.57143    0    2  620.00000  628.57143  1.38%     -    0s
+Scenario 1 has been solved. 0/3 scenarios left.
+
+Explored 1 nodes (4 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 720 660 640 ... 420
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.200000000000e+02, best bound 7.200000000000e+02, gap 0.0000%
+Scenario 0: 620.0
+Scenario 1: 660.0
+Scenario 2: 720.0

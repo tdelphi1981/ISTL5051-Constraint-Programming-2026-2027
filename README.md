@@ -20,6 +20,7 @@ Materials are added every week. Each week's first release is pinned by a `weekNN
 | 6 | Modeling Languages I: MiniZinc and Solver Independence | [PDF](lecture-notes/Week06_Modeling_Languages_I.pdf) | [Slides](slides/Week06_Modeling_Languages_I.pdf) | [Lab](labs/Lab06_Modeling_Languages_I.pdf) | [Code](kod_ornekleri/hafta06) |
 | 7 | Modeling Languages II: The Mathematical Programming View | [PDF](lecture-notes/Week07_Modeling_Languages_II.pdf) | [Slides](slides/Week07_Modeling_Languages_II.pdf) | [Lab](labs/Lab07_Modeling_Languages_II.pdf) | [Code](kod_ornekleri/hafta07) |
 | 8 | Soft Constraints and Optimization | [PDF](lecture-notes/Week08_Soft_Constraints_and_Optimization.pdf) | [Slides](slides/Week08_Soft_Constraints_and_Optimization.pdf) | [Lab](labs/Lab08_Soft_Constraints_and_Optimization.pdf) | [Code](kod_ornekleri/hafta08) |
+| 10 | Duality, Shadow Prices and What-If Analysis | [PDF](lecture-notes/Week10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Slides](slides/Week10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Lab](labs/Lab10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Code](kod_ornekleri/hafta10) |
 
 ## Folders
 
