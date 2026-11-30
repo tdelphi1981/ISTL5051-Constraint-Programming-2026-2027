@@ -1,0 +1,12 @@
+Status: OPTIMAL
+Start: start=0 end=0
+A: start=3 end=7
+B: start=0 end=3
+C: start=3 end=5
+D: start=7 end=12
+E: start=5 end=8
+F: start=8 end=12
+G: start=12 end=14
+H: start=12 end=15
+End: start=15 end=15
+Makespan: 15

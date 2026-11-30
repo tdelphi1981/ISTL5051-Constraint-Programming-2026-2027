@@ -1,0 +1,5 @@
+Status: OPTIMAL
+U1: start=0 end=4
+U2: start=4 end=7
+U3: start=4 end=5
+Makespan: 7

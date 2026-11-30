@@ -1,0 +1,5 @@
+Status: OPTIMAL
+T1: start=0 end=3
+T2: start=3 end=5
+T3: start=3 end=5
+Makespan: 5

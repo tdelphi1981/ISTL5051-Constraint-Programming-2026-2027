@@ -1,0 +1,2 @@
+Status: OPTIMAL
+Makespan: 930

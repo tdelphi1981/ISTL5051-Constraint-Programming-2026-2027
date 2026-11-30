@@ -1,0 +1,8 @@
+Status: OPTIMAL
+job0_op0: machine=0 start=0 end=3
+job0_op1: machine=1 start=7 end=9
+job1_op0: machine=0 start=0 end=2
+job1_op1: machine=1 start=3 end=7
+job2_op0: machine=1 start=0 end=3
+job2_op1: machine=0 start=7 end=8
+Makespan: 9
