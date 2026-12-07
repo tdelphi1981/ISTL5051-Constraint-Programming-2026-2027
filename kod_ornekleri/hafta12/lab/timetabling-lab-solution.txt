@@ -1,0 +1,12 @@
+Status: OPTIMAL
+L1: slot S4
+L2: slot S2
+L3: slot S3
+L4: slot S1
+L5: slot S2
+L6: slot S1
+L7: slot S3
+S1: 2 course(s) -> ['L4', 'L6']
+S2: 2 course(s) -> ['L2', 'L5']
+S3: 2 course(s) -> ['L3', 'L7']
+S4: 1 course(s) -> ['L1']

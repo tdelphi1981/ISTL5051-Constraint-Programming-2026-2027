@@ -22,6 +22,7 @@ Materials are added every week. Each week's first release is pinned by a `weekNN
 | 8 | Soft Constraints and Optimization | [PDF](lecture-notes/Week08_Soft_Constraints_and_Optimization.pdf) | [Slides](slides/Week08_Soft_Constraints_and_Optimization.pdf) | [Lab](labs/Lab08_Soft_Constraints_and_Optimization.pdf) | [Code](kod_ornekleri/hafta08) |
 | 10 | Duality, Shadow Prices and What-If Analysis | [PDF](lecture-notes/Week10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Slides](slides/Week10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Lab](labs/Lab10_Duality_Shadow_Prices_and_What_If_Analysis.pdf) | [Code](kod_ornekleri/hafta10) |
 | 11 | Constraint-Based Scheduling I | [PDF](lecture-notes/Week11_Constraint_Based_Scheduling_I.pdf) | [Slides](slides/Week11_Constraint_Based_Scheduling_I.pdf) | [Lab](labs/Lab11_Constraint_Based_Scheduling_I.pdf) | [Code](kod_ornekleri/hafta11) |
+| 12 | Scheduling and Planning II: Timetabling, Rostering and Hybrids | [PDF](lecture-notes/Week12_Scheduling_and_Planning_II.pdf) | [Slides](slides/Week12_Scheduling_and_Planning_II.pdf) | [Lab](labs/Lab12_Scheduling_and_Planning_II.pdf) | [Code](kod_ornekleri/hafta12) |
 
 ## Folders
 

@@ -1,0 +1,5 @@
+Status: OPTIMAL
+N1: Mon:off  Tue:morning  Wed:morning  Thu:morning  Fri:morning
+N2: Mon:morning  Tue:off  Wed:off  Thu:off  Fri:off
+N3: Mon:evening  Tue:evening  Wed:evening  Thu:evening  Fri:evening
+Total penalty: 5
